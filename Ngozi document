@@ -1,0 +1,86 @@
+                                                                                                             
+·    MY PORTFOLIO                                                                                                                                                                                                                                    
+SITE STRUCTURE (Navigation)                                                                                                                                                                                                                         
+index.html (Home)
+projects.html (My Work)
+about.html (About / Resume)
+contact.html (Contact)
+ 
+    HOME PAGE (index.html)                                                                                           Page Title: Home | Uduka Ngozi
+Hero Section Layout:                                                                                                                   Left Column:                                                                                                                              H1:"Uduka Ngozi
+H2: "Aspiring Computer Scientist"
+Paragraph: "[ 'I am a desirous  student with skills in web design, graphic design,and Python. I enjoy designing and learning new technologies.']"
+Right Column:
+Insert: Professional headshot image (profile.jpg with alt="[uduka ngozi]")
+
+Uduka Ngozi      
+1. At the left side of my home page I want a brief description about myself for example "my name is ngozi i am a computer literate and a web developer who love graphic designs.
+2.  At the right side of   my homepage i want to see my profile picture
+ 
+                                                                                                                                                                                        
+PROJECTS PAGE (projects.html
+Page Title: "My Work | [Uduka Ngozi ]"
+Layout: CSS Grid with 2-3 columns on desktop.
+Project Card Components (Repeat for each project):
+            Project Title: H3 - [Ngozi_Portfolio”
+            Project Image: [project-image.jpg] with alt="Screenshot of [Project Name]"
+            Description: P - “[ My portfolio include a professional work that showcase my skills and  achievement for example my project which are]:
+·Python
+·Wireframing
+·Canva
+·Graphic Designs
+·Programming    
+               
+             structure layouts using Flexbox.']"
+
+Header:Uduka Ngozi
+Hero Area: My name is uduka ngozi
+·Computational thinking
+·Python
+·Wireframe
+·canva
+Footer:uduka ngozi
+
+
+            Tech Tags: Span tags with classes: <span  class ="tech-tag" html </sp                <spaclass="tech-tag">CSS</  
+
+ABOUT/RESUME PAGE (about.html)                                                                              Page Title: "About | [Uduka Ngozi]"    
+ Two-Column Layout:      
+Left column (Education):                                                                                                                        
+                                                                                                     
+H2: "Education"
+H3: "[Festac Girls Senior Secondary school]"
+P: "[2021-2025]"
+Ul: [I want to become a computer scientist, with the knowledge I have in web design, graphic design, and HTML and CSS. This will help build up my courage to become a computer scientist]
+                                            Right Column (Skills):
+                                                          H2: "Skills"
+                                                          H3: "Web Development"
+                                                          Ul: [HTML, CSS, Wireframing]
+                                                          H3: "Programming"
+                                                           Ul: [Python]
+                                                           H3: "Design"
+                                                            Ul: [Canva]
+
+                                                                                CONTACT PAGE (contact.html)
+                                                                                mail: uduka.ngozi@example.com
+                                                                                
+                                                                            Page Title: "Contact | [Uduka Ngozi]"
+                                                                     Layout: Centered form.
+                                                                      Content:
+                                                           H1: "Get In Touch"
+                                                           Form with fields:
+                                              Input: name (uduka ngozi)
+ message "You can feel free to reach out to me from my contact below")
+           Contact Info below form:
+           P: "Email:    
+           [ngoziuduka@example.com ]”
+ "GitHub: uduka ngozi
+
+            FINAL PROMPT
+                                                                                                                                                                                              My name is uduka  ngozi who love graphic designs and my                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Learning journey as an  aspiring computer literate  And a web develop my portfolio highlights my progress,creativity and growing in technical skills and knowledge making me explore more project.
+                                        
+                                    
+                       
+
+         
+

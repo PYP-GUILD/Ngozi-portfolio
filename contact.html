@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Uduka Ngozi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav"><div class="container"><h1 class="brand">Uduka Ngozi</h1><nav><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container" style="max-width:640px">
+    <h2>Let's Connect 💬</h2>
+    <p>I'd love to hear from you! Whether you have questions, want to collaborate, or just want to chat about tech and design, feel free to reach out. I'll get back to you as soon as I can.</p>
+
+    <form id="contactForm" style="display:grid;gap:10px;margin-top:12px">
+      <label>Name<input type="text" name="from_name" placeholder="Your name" style="padding:8px;border-radius:8px;border:1px solid #e6eefc" required></label>
+      <label>Email<input type="email" name="from_email" placeholder="you@example.com" style="padding:8px;border-radius:8px;border:1px solid #e6eefc" required></label>
+      <label>Message<textarea name="message" rows="6" placeholder="Write a short message" style="padding:8px;border-radius:8px;border:1px solid #e6eefc" required></textarea></label>
+      <p style="margin:0"><button class="button" type="submit">Send message</button></p>
+    </form>
+
+    <section style="margin-top:18px;color:var(--muted)">
+      <p><strong>📧 Email:</strong> <a href="mailto:ngoziuduka@example.com">ngoziuduka@example.com</a></p>
+      <p><strong>:</strong> <a href="#"></a> </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>Uduka Ngozi</h3>
+        <p class="muted">Let's build something together</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <p><strong>Email</strong><br><a href="mailto:ngoziuduka@example.com">ngoziuduka@example.com</a></p>
+        <p><strong>GitHub</strong><br><a href="#">github.com/uduka-ngozi</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year4"></span> Uduka Ngozi • Thank you for visiting</small>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"></script>
+  <script>
+    // Initialize EmailJS with your public key
+    emailjs.init('y4r0aaqh4iLEGW-5U'); // Replace with your public key from EmailJS
+    
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      // Send email using EmailJS
+      emailjs.sendForm('service_p7rrmgg', 'template_4cz96aq', this)
+        .then(() => {
+          alert('✓ Message sent successfully! I\'ll get back to you soon.');
+          document.getElementById('contactForm').reset();
+        })
+        .catch((error) => {
+          alert('✗ Error sending message. Please try again or email me directly.');
+          console.error('EmailJS error:', error);
+        });
+    });
+  </script>
+  <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+</html>

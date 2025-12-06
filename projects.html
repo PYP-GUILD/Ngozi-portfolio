@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projects — Uduka Ngozi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav"><div class="container"><h1 class="brand">Uduka Ngozi</h1><nav><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></header>
+
+  <main class="container">
+    <h2>My Projects 🚀</h2>
+    <p>Here are some projects I'm working on and have completed. They showcase my growing skills in web development, Python, and graphic design. I'm always learning and challenging myself with new ideas.</p>
+
+    <section class="projects-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px">
+      <!-- Project with video (controls enabled for play / pause) -->
+      <article class="card" style="background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 14px rgba(16,24,40,0.03)">
+        <video class="card-video" src="project1.mp4" controls preload="metadata" poster="assets/project1.jpg">
+          Your browser does not support the video tag.
+        </video>
+        <h3 style="margin:12px 0 6px">Graphic design</h3>
+        <p style="margin:0 0 8px;color:var(--muted);font-size:0.95rem"> This is a canva video edit talking about pyp guild program 2025 this has helped me grow in the knowledge of canva,and how to use a responsive design   
+        <div style="margin-top:8px"><span class="tag">HTML</span> <span class="tag">CSS</span></div>
+      </article>
+
+      <!-- Image-based project card -->
+      <article class="card" style="background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 14px rgba(16,24,40,0.03)">
+        <img src="Project2.png" alt="Screenshot of Project 2" style="width:100%;border-radius:8px;object-fit:cover;height:180px;display:block">
+        <h3 style="margin:12px 0 6px">Python Practice</h3>
+        <p style="margin:0 0 8px;color:var(--muted);font-size:0.95rem">Small Python scripts and exercises that demonstrate problem-solving and core programming concepts.</p>
+        <div style="margin-top:8px"><span class="tag">Python</span></div>
+      </article>
+
+      <!-- Project 3: Graphic Design -->
+      <article class="card" style="background:var(--card);padding:14px;border-radius:8px;box-shadow:0 6px 14px rgba(16,24,40,0.03)">
+        <img src="Screenshot_20250920-093705(1).jpg" alt="Graphic design project mockup" style="width:100%;border-radius:8px;object-fit:cover;height:350px;display:block">
+        <h3 style="margin:12px 0 6px">Graphic Design</h3>
+        <p style="margin:0 0 8px;color:var(--muted);font-size:0.95rem">Creative designs and visual assets created with design tools. Includes branding, posters, and digital artwork.</p>
+        <div style="margin-top:8px"><span class="tag">Design</span> <span class="tag">Canva</span></div>
+      </article>
+
+      <!-- Project 4: Web Development -->
+      <article class="card" style="background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 14px rgba(16,24,40,0.03)">
+        <img src="Screenshot from 2025-12-02 16-22-43.png" alt="Web development project screenshot" style="width:100%;border-radius:8px;object-fit:cover;height:180px;display:block">
+        <h3 style="margin:12px 0 6px">Responsive Website</h3>
+        <p style="margin:0 0 8px;color:var(--muted);font-size:0.95rem">A fully responsive website built from scratch with modern CSS and mobile-first design principles.</p>
+        <div style="margin-top:8px"><span class="tag">HTML</span> <span class="tag">CSS</span> <span class="tag">Responsive</span></div>
+      </article>
+
+     
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>Uduka Ngozi</h3>
+        <p class="muted">Student Portfolio</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <p><strong>Email</strong><br><a href="mailto:ngoziuduka58@gmail.com">    </a></p>
+        <p><strong>GitHub</strong><br><a href="#">github.com/uduka-ngozi</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <small>© <span id="year2"></span> Uduka Ngozi • All rights reserved</small>
+    </div>
+  </footer>
+  <script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
